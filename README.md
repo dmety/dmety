@@ -5,31 +5,29 @@
 </p>
 
 <p align="center">
-  <b>Turning sci-fi inspiration into interactive projects.</b><br />
-  Exploring AI, computer vision &amp; connected systems.
+  <b>Building AI agents for real workflows.</b><br />
+  Exploring agent applications, Java backend engineering and reliability.
 </p>
 
 <p align="center">
   <a href="https://github.com/dmety?tab=repositories">Explore projects ↗</a> &nbsp;·&nbsp;
   <a href="https://github.com/dmety/Personal-knowledge-base">Zhixu · Knowledge Base ↗</a> &nbsp;·&nbsp;
-  <a href="https://github.com/dmety/Property_Rights_Trading">BlockTrade ↗</a>
+  <a href="https://github.com/dmety/Travel-Assistant-Agent">Travel Assistant ↗</a>
 </p>
 
 ---
 
 ### / IDENTITY · WHAT I BUILD
 
-Hi, I'm **dmety**. My projects explore **business systems × computer vision × creative interaction**.
-
-**Connect systems. Perceive the world. Create imaginative interactions.**
+Hi, I'm **dmety**. I focus on **AI agent applications × Java backend engineering × reliability**, with an interest in verifiable tool calls, state constraints and regression tests for real workflows.
 
 | Focus | What I explore | Project evidence |
 | :--- | :--- | :--- |
-| 🔗 Systems & mobile | Connecting Android, business APIs, databases and blockchain contracts for trading and ownership workflows | [BlockTrade ↗](https://github.com/dmety/Property_Rights_Trading) |
-| 👁️ Computer vision | Turning images, video and camera input into detection results and pose visualizations | [Plant detection ↗](https://github.com/dmety/plant-disease-detection) · [Pose detection ↗](https://github.com/dmety/human-pose-demo) |
-| ✨ Creative interaction | Building personal knowledge workflows with AI-assisted review, alongside gesture interaction and creative web experiments | [Zhixu · Knowledge Base ↗](https://github.com/dmety/Personal-knowledge-base) · [Particle experiments ↗](https://github.com/dmety/-) |
+| 🤖 Agent applications | Tool calling, planning state, MCP and human review | [Travel Assistant ↗](https://github.com/dmety/Travel-Assistant-Agent) · [Zhixu ↗](https://github.com/dmety/Personal-knowledge-base) |
+| 🔗 Java backend | Spring Boot services, persistence, regression testing and system integration | [Travel Assistant ↗](https://github.com/dmety/Travel-Assistant-Agent) · [Apache Dubbo PR ↗](https://github.com/apache/dubbo/pull/16806) |
+| 👁️ Reliability & research | Industrial visual anomaly detection, feedback errors and reproducible experiments | [PatchCore experiments ↗](https://github.com/dmety/patchcore-feedback-replay) |
 
-Building personal projects and contributing targeted fixes to open source.
+Building projects and contributing to upstream open source.
 
 ### / TECH STACK · TOOLS IN MY PROJECTS
 
@@ -38,6 +36,14 @@ Building personal projects and contributing targeted fixes to open source.
 <sub>These tools appear in my public projects. Follow the project links above to see how they are used.</sub>
 
 ### / SELECTED WORK
+
+| Project | Engineering focus |
+| :--- | :--- |
+| [Travel Assistant ↗](https://github.com/dmety/Travel-Assistant-Agent/tree/main-v2) | Team project lead and developer. Contributed to agent integration contracts, itinerary state and hard-constraint validation, MySQL persistence, and retrieval improvements. Plan drafts require user confirmation before saving. |
+| [Zhixu · Knowledge Base ↗](https://github.com/dmety/Personal-knowledge-base) | Self-hosted knowledge workspace and MCP tools, with source provenance, AI-assisted drafts, relationship suggestions and item-by-item human review. |
+
+<details>
+<summary>More projects and visual cards</summary>
 
 <table>
   <tr>
@@ -74,6 +80,8 @@ Building personal projects and contributing targeted fixes to open source.
   </tr>
 </table>
 
+</details>
+
 ### / RESEARCH EXPERIMENTS
 
 I study the reliability of industrial visual anomaly detection, with a focus on how a single erroneous normal-feedback update to a PatchCore memory bank can suppress defect alarms on other specimens.
@@ -88,22 +96,26 @@ I study the reliability of industrial visual anomaly detection, with a focus on 
 
 I contribute bug fixes, regression tests and documentation improvements to upstream open-source projects.
 
-**Merged contributions**
+**Merged contributions (5)**
 
 | Project | Contribution | Record |
 | :--- | :--- | :--- |
 | Apache Dubbo | Fix ISO 8601 fractional-second timestamps and single-digit RFC 1123 HTTP Date header parsing; add regression tests | [PR #16806 ↗](https://github.com/apache/dubbo/pull/16806) · Merged |
 | Apache Dubbo | Add five regression cases for legacy date formats, including date-only, minute-precision, asctime and RFC 1036 inputs | [PR #16812 ↗](https://github.com/apache/dubbo/pull/16812) · Merged |
 | Microsoft TypeScript | Add strict-mode diagnostics and regression cases for class names `eval` / `arguments` | [PR #64682 ↗](https://github.com/microsoft/TypeScript/pull/64682) · Merged |
+| OpenClaw | Clarify automatic-update restarts for foreground Gateways and correct the externally supervised update workflow | [PR #231057 ↗](https://github.com/openclaw/openclaw/pull/231057) · Merged |
 | LangGraph Redis | Fix the documented context-manager usage of RedisSaver | [PR #207 ↗](https://github.com/redis-developer/langgraph-redis/pull/207) · Merged |
 
-**Submitted contributions (pending review as of 2026-12-23)**
+**Open contributions (6, as of 2026-12-23)**
 
 | Project | Contribution | Record |
 | :--- | :--- | :--- |
 | LangChain4j | Clarify `maxRetries` support for Gemini batch embeddings | [PR #7703 ↗](https://github.com/langchain4j/langchain4j/pull/7703) |
 | MyBatis | Document primitive and boxed array aliases in the English and Chinese guides | [PR #3989 ↗](https://github.com/mybatis/mybatis-3/pull/3989) |
 | Vant | Document bottom spacing to keep the last row visible with a bottom Sticky | [PR #14016 ↗](https://github.com/youzan/vant/pull/14016) |
+| n8n | Fix the manual sandbox setup documentation link in Assistant onboarding | [PR #48564 ↗](https://github.com/n8n-io/n8n/pull/48564) |
+| Axios | Clarify `timeoutErrorMessage` support across adapters | [PR #11620 ↗](https://github.com/axios/axios/pull/11620) |
+| Dify | Share the endpoint graph test fixture for build and edit handlers | [PR #49257 ↗](https://github.com/langgenius/dify/pull/49257) |
 
 <sub>Follow each PR link for its current review and merge status.</sub>
 
