@@ -5,31 +5,29 @@
 </p>
 
 <p align="center">
-  <b>把科幻灵感，写成可以交互的作品。</b><br />
-  Exploring AI, computer vision &amp; connected systems.
+  <b>让 AI Agent 走进真实业务。</b><br />
+  关注 Agent 应用、Java 后端工程与可靠性验证。
 </p>
 
 <p align="center">
   <a href="https://github.com/dmety?tab=repositories">探索项目 ↗</a> &nbsp;·&nbsp;
   <a href="https://github.com/dmety/Personal-knowledge-base">知序 · 个人知识库 ↗</a> &nbsp;·&nbsp;
-  <a href="https://github.com/dmety/Property_Rights_Trading">BlockTrade ↗</a>
+  <a href="https://github.com/dmety/Travel-Assistant-Agent">出逃计划 · 旅游助手 ↗</a>
 </p>
 
 ---
 
 ### / IDENTITY · 我在构建什么
 
-Hi, I'm **dmety**. 我的项目围绕 **业务系统 × 计算机视觉 × 创意交互** 展开。
+Hi, I'm **dmety**. 我关注 **AI Agent 应用 × Java 后端工程 × 可靠性验证**，从实际业务场景出发，重视可验证的工具调用、状态约束和回归测试。
 
-**连接多端，感知现实，让交互更有想象力。**
-
-| 方向 | 我在探索 | 从作品开始 |
+| 方向 | 我在探索 | 项目证据 |
 | :--- | :--- | :--- |
-| 🔗 业务与移动端 | 连接 Android、业务 API、数据库与链上合约，探索交易与确权流程 | [BlockTrade ↗](https://github.com/dmety/Property_Rights_Trading) |
-| 👁️ 计算机视觉 | 将图像、视频和摄像头输入转为检测结果与姿态可视化 | [植物识别 ↗](https://github.com/dmety/plant-disease-detection) · [姿态识别 ↗](https://github.com/dmety/human-pose-demo) |
-| ✨ 创意交互 | 构建带 AI 建议审核的个人知识工作流，探索手势交互与创意 Web 实验 | [知序 · 个人知识库 ↗](https://github.com/dmety/Personal-knowledge-base) · [粒子实验 ↗](https://github.com/dmety/-) |
+| 🤖 Agent 应用 | 工具调用、规划状态、MCP 与人工审核 | [出逃计划 ↗](https://github.com/dmety/Travel-Assistant-Agent) · [知序 ↗](https://github.com/dmety/Personal-knowledge-base) |
+| 🔗 Java 后端 | Spring Boot 业务服务、持久化、回归测试与系统集成 | [出逃计划 ↗](https://github.com/dmety/Travel-Assistant-Agent) · [Apache Dubbo PR ↗](https://github.com/apache/dubbo/pull/16806) |
+| 👁️ 可靠性与实验 | 工业视觉异常检测、反馈错误与可复现实验 | [PatchCore 实验 ↗](https://github.com/dmety/patchcore-feedback-replay) |
 
-持续构建个人项目，也通过具体的问题修复参与开源。
+持续构建项目，并参与上游开源贡献。
 
 ### / TECH STACK · 技术地图
 
@@ -37,7 +35,15 @@ Hi, I'm **dmety**. 我的项目围绕 **业务系统 × 计算机视觉 × 创�
 
 <sub>这些工具出现在我的公开项目中；点击上方作品链接，可以查看它们如何被使用。</sub>
 
-### / SELECTED WORK
+### / SELECTED WORK · 代表项目
+
+| 项目 | 技术与实践 |
+| :--- | :--- |
+| [出逃计划 · 旅游助手 ↗](https://github.com/dmety/Travel-Assistant-Agent/tree/main-v2) | 团队项目经理兼开发者。参与 Agent 接入契约、行程状态和硬约束校验、MySQL 持久化及检索改进；用户确认后保存正式行程。 |
+| [知序 · 个人知识库 ↗](https://github.com/dmety/Personal-knowledge-base) | 自部署知识库与 MCP 工具，支持来源追溯、AI 草稿、知识关系建议和逐项人工审核。 |
+
+<details>
+<summary>其他作品与项目卡片</summary>
 
 <table>
   <tr>
@@ -74,6 +80,8 @@ Hi, I'm **dmety**. 我的项目围绕 **业务系统 × 计算机视觉 × 创�
   </tr>
 </table>
 
+</details>
+
 ### / RESEARCH EXPERIMENTS · 论文实验
 
 关注工业视觉异常检测的可靠性，研究 PatchCore 记忆库发生单次错误正常反馈更新时，是否会抑制其他工件上原本能够检测到的缺陷告警。
@@ -88,22 +96,26 @@ Hi, I'm **dmety**. 我的项目围绕 **业务系统 × 计算机视觉 × 创�
 
 通过 Bug 修复、回归测试和文档改进参与上游开源项目。
 
-**已合并贡献**
+**已合并贡献（5 个）**
 
 | 项目 | 贡献内容 | 记录 |
 | :--- | :--- | :--- |
 | Apache Dubbo | 修复 ISO 8601 小数秒时间戳及 RFC 1123 HTTP Date 中一位数日期的解析问题，补充回归测试 | [PR #16806 ↗](https://github.com/apache/dubbo/pull/16806) · 已合并 |
 | Apache Dubbo | 为日期、分钟精度、asctime 和 RFC 1036 等历史日期格式补充 5 个回归用例 | [PR #16812 ↗](https://github.com/apache/dubbo/pull/16812) · 已合并 |
 | Microsoft TypeScript | 为 `eval` / `arguments` 类名补充严格模式诊断与回归用例 | [PR #64682 ↗](https://github.com/microsoft/TypeScript/pull/64682) · 已合并 |
+| OpenClaw | 澄清前台 Gateway 自动更新与重启行为，修正外部进程监管下的更新指引 | [PR #231057 ↗](https://github.com/openclaw/openclaw/pull/231057) · 已合并 |
 | LangGraph Redis | 修正文档中 RedisSaver 的上下文管理用法 | [PR #207 ↗](https://github.com/redis-developer/langgraph-redis/pull/207) · 已合并 |
 
-**已提交贡献（截至 2026-12-23 待审核）**
+**待审核贡献（6 个，截至 2026-12-23）**
 
 | 项目 | 贡献内容 | 记录 |
 | :--- | :--- | :--- |
 | LangChain4j | 澄清 Gemini 批量嵌入模型的 `maxRetries` 配置支持 | [PR #7703 ↗](https://github.com/langchain4j/langchain4j/pull/7703) |
 | MyBatis | 补充基本类型数组与包装类型数组别名的中英文文档 | [PR #3989 ↗](https://github.com/mybatis/mybatis-3/pull/3989) |
 | Vant | 补充底部 Sticky 场景下末行内容避免被遮挡的布局说明 | [PR #14016 ↗](https://github.com/youzan/vant/pull/14016) |
+| n8n | 修正 Assistant 初始化向导中的手动沙箱配置文档链接 | [PR #48564 ↗](https://github.com/n8n-io/n8n/pull/48564) |
+| Axios | 澄清不同适配器对 `timeoutErrorMessage` 的支持 | [PR #11620 ↗](https://github.com/axios/axios/pull/11620) |
+| Dify | 复用构建与编辑处理器的 endpoint graph 测试 fixture | [PR #49257 ↗](https://github.com/langgenius/dify/pull/49257) |
 
 <sub>具体评审与合并进度以各 PR 链接的实时状态为准。</sub>
 
