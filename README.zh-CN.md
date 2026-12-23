@@ -74,22 +74,38 @@ Hi, I'm **dmety**. 我的项目围绕 **业务系统 × 计算机视觉 × 创�
   </tr>
 </table>
 
-### / CREATIVE LAB
+### / RESEARCH EXPERIMENTS · 论文实验
 
-| 实验 | 探索方向 |
-| :--- | :--- |
-| [ZenParticles ↗](https://github.com/dmety/-) | 双手操控 3D 粒子，以自然语言探索 AI 生成的粒子形态 · Three.js / MediaPipe / Gemini |
-| [AI 狼人杀法官 ↗](https://github.com/dmety/Werewolf_Kill) | AI 剧情、P2P 联机、自动游戏流程与浏览器语音播报 |
-| [EcoLife ↗](https://github.com/dmety/EcoLife) | 碳足迹记录、垃圾分类与绿色生活的 AI 前端实验 |
+关注工业视觉异常检测的可靠性，研究 PatchCore 记忆库发生单次错误正常反馈更新时，是否会抑制其他工件上原本能够检测到的缺陷告警。
 
-### / OPEN SOURCE
-
-我也在通过具体的问题修复参与开源。这些 PR 已提交，评审与合并进度以链接中的实时状态为准。
-
-| 项目 | 提交的改动 | 记录 |
+| 实验 | 研究内容 | 实验记录 |
 | :--- | :--- | :--- |
-| Microsoft TypeScript | 为 `eval` / `arguments` 类名补充严格模式诊断与回归用例 | [PR #64682 ↗](https://github.com/microsoft/TypeScript/pull/64682) |
-| LangGraph Redis | 修正文档中 RedisSaver 的上下文管理用法 | [PR #207 ↗](https://github.com/redis-developer/langgraph-redis/pull/207) |
+| PatchCore · 跨工件缺陷告警丢失 | 在 M²AD 数据集（Car、Cube、Motor）上以固定阈值重放独立反馈事件，分析已检出缺陷的告警丢失及限制记忆库更新的代价。 | [实验代码与数据导出 ↗](https://github.com/dmety/patchcore-feedback-replay) |
+
+<sub>公开仓库支持基于导出的计数与基线分数复现论文表格，无需 GPU；尚未独立验证从原始图像完整复跑。</sub>
+
+### / OPEN SOURCE · 开源贡献
+
+通过 Bug 修复、回归测试和文档改进参与上游开源项目。
+
+**已合并贡献**
+
+| 项目 | 贡献内容 | 记录 |
+| :--- | :--- | :--- |
+| Apache Dubbo | 修复 ISO 8601 小数秒时间戳及 RFC 1123 HTTP Date 中一位数日期的解析问题，补充回归测试 | [PR #16806 ↗](https://github.com/apache/dubbo/pull/16806) · 已合并 |
+| Apache Dubbo | 为日期、分钟精度、asctime 和 RFC 1036 等历史日期格式补充 5 个回归用例 | [PR #16812 ↗](https://github.com/apache/dubbo/pull/16812) · 已合并 |
+| Microsoft TypeScript | 为 `eval` / `arguments` 类名补充严格模式诊断与回归用例 | [PR #64682 ↗](https://github.com/microsoft/TypeScript/pull/64682) · 已合并 |
+| LangGraph Redis | 修正文档中 RedisSaver 的上下文管理用法 | [PR #207 ↗](https://github.com/redis-developer/langgraph-redis/pull/207) · 已合并 |
+
+**已提交贡献（截至 2026-12-23 待审核）**
+
+| 项目 | 贡献内容 | 记录 |
+| :--- | :--- | :--- |
+| LangChain4j | 澄清 Gemini 批量嵌入模型的 `maxRetries` 配置支持 | [PR #7703 ↗](https://github.com/langchain4j/langchain4j/pull/7703) |
+| MyBatis | 补充基本类型数组与包装类型数组别名的中英文文档 | [PR #3989 ↗](https://github.com/mybatis/mybatis-3/pull/3989) |
+| Vant | 补充底部 Sticky 场景下末行内容避免被遮挡的布局说明 | [PR #14016 ↗](https://github.com/youzan/vant/pull/14016) |
+
+<sub>具体评审与合并进度以各 PR 链接的实时状态为准。</sub>
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Build things that make people curious." />
