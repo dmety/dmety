@@ -74,22 +74,38 @@ Building personal projects and contributing targeted fixes to open source.
   </tr>
 </table>
 
-### / CREATIVE LAB
+### / RESEARCH EXPERIMENTS
 
-| Experiment | Exploration |
-| :--- | :--- |
-| [ZenParticles ↗](https://github.com/dmety/-) | Control 3D particles with hand gestures and explore AI-generated shapes using natural language · Three.js / MediaPipe / Gemini |
-| [AI Werewolf Moderator ↗](https://github.com/dmety/Werewolf_Kill) | AI stories, P2P multiplayer, automated game flows and browser speech synthesis |
-| [EcoLife ↗](https://github.com/dmety/EcoLife) | An AI frontend experiment for carbon tracking, waste sorting and greener living |
+I study the reliability of industrial visual anomaly detection, with a focus on how a single erroneous normal-feedback update to a PatchCore memory bank can suppress defect alarms on other specimens.
+
+| Experiment | Research focus | Reproducibility |
+| :--- | :--- | :--- |
+| PatchCore · Cross-specimen alarm loss | Replay isolated feedback events on M²AD (Car, Cube and Motor) at a fixed threshold; evaluate the loss of previously detected defect alarms and the trade-off of limiting memory updates. | [Experimental code and data exports ↗](https://github.com/dmety/patchcore-feedback-replay) |
+
+<sub>The public repository reproduces the reported tables from exported counts and baseline scores without a GPU. An independent rerun from raw images has not been verified.</sub>
 
 ### / OPEN SOURCE
 
-I also contribute targeted fixes to open source. These PRs have been submitted; their links show the current review and merge status.
+I contribute bug fixes, regression tests and documentation improvements to upstream open-source projects.
 
-| Project | Submitted change | Record |
+**Merged contributions**
+
+| Project | Contribution | Record |
 | :--- | :--- | :--- |
-| Microsoft TypeScript | Add strict-mode diagnostics and regression cases for class names `eval` / `arguments` | [PR #64682 ↗](https://github.com/microsoft/TypeScript/pull/64682) |
-| LangGraph Redis | Fix the documented context-manager usage of RedisSaver | [PR #207 ↗](https://github.com/redis-developer/langgraph-redis/pull/207) |
+| Apache Dubbo | Fix ISO 8601 fractional-second timestamps and single-digit RFC 1123 HTTP Date header parsing; add regression tests | [PR #16806 ↗](https://github.com/apache/dubbo/pull/16806) · Merged |
+| Apache Dubbo | Add five regression cases for legacy date formats, including date-only, minute-precision, asctime and RFC 1036 inputs | [PR #16812 ↗](https://github.com/apache/dubbo/pull/16812) · Merged |
+| Microsoft TypeScript | Add strict-mode diagnostics and regression cases for class names `eval` / `arguments` | [PR #64682 ↗](https://github.com/microsoft/TypeScript/pull/64682) · Merged |
+| LangGraph Redis | Fix the documented context-manager usage of RedisSaver | [PR #207 ↗](https://github.com/redis-developer/langgraph-redis/pull/207) · Merged |
+
+**Submitted contributions (pending review as of 2026-12-23)**
+
+| Project | Contribution | Record |
+| :--- | :--- | :--- |
+| LangChain4j | Clarify `maxRetries` support for Gemini batch embeddings | [PR #7703 ↗](https://github.com/langchain4j/langchain4j/pull/7703) |
+| MyBatis | Document primitive and boxed array aliases in the English and Chinese guides | [PR #3989 ↗](https://github.com/mybatis/mybatis-3/pull/3989) |
+| Vant | Document bottom spacing to keep the last row visible with a bottom Sticky | [PR #14016 ↗](https://github.com/youzan/vant/pull/14016) |
+
+<sub>Follow each PR link for its current review and merge status.</sub>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/dmety/dmety/main/assets/footer.svg" width="100%" alt="Build things that make people curious." />
