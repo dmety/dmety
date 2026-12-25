@@ -106,7 +106,7 @@ Hi, I'm **dmety**. 我关注 **AI Agent 应用 × Java 后端工程 × 可靠性
 | OpenClaw | 澄清前台 Gateway 自动更新与重启行为，修正外部进程监管下的更新指引 | [PR #231057 ↗](https://github.com/openclaw/openclaw/pull/231057) · 已合并 |
 | LangGraph Redis | 修正文档中 RedisSaver 的上下文管理用法 | [PR #207 ↗](https://github.com/redis-developer/langgraph-redis/pull/207) · 已合并 |
 
-**待审核贡献（6 个，截至 2026-12-23）**
+**待审核贡献（5 个，截至 2026-12-25）**
 
 | 项目 | 贡献内容 | 记录 |
 | :--- | :--- | :--- |
@@ -115,7 +115,8 @@ Hi, I'm **dmety**. 我关注 **AI Agent 应用 × Java 后端工程 × 可靠性
 | Vant | 补充底部 Sticky 场景下末行内容避免被遮挡的布局说明 | [PR #14016 ↗](https://github.com/youzan/vant/pull/14016) |
 | n8n | 修正 Assistant 初始化向导中的手动沙箱配置文档链接 | [PR #48564 ↗](https://github.com/n8n-io/n8n/pull/48564) |
 | Axios | 澄清不同适配器对 `timeoutErrorMessage` 的支持 | [PR #11620 ↗](https://github.com/axios/axios/pull/11620) |
-| Dify | 复用构建与编辑处理器的 endpoint graph 测试 fixture | [PR #49257 ↗](https://github.com/langgenius/dify/pull/49257) |
+
+<sub>归档：[Dify PR #49257 ↗](https://github.com/langgenius/dify/pull/49257) 已关闭未合并，上游移除了拟重构的测试 fixture。</sub>
 
 <sub>具体评审与合并进度以各 PR 链接的实时状态为准。</sub>
 
