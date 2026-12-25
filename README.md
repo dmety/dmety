@@ -106,7 +106,7 @@ I contribute bug fixes, regression tests and documentation improvements to upstr
 | OpenClaw | Clarify automatic-update restarts for foreground Gateways and correct the externally supervised update workflow | [PR #231057 ↗](https://github.com/openclaw/openclaw/pull/231057) · Merged |
 | LangGraph Redis | Fix the documented context-manager usage of RedisSaver | [PR #207 ↗](https://github.com/redis-developer/langgraph-redis/pull/207) · Merged |
 
-**Open contributions (6, as of 2026-12-23)**
+**Open contributions (5, as of 2026-12-25)**
 
 | Project | Contribution | Record |
 | :--- | :--- | :--- |
@@ -115,7 +115,8 @@ I contribute bug fixes, regression tests and documentation improvements to upstr
 | Vant | Document bottom spacing to keep the last row visible with a bottom Sticky | [PR #14016 ↗](https://github.com/youzan/vant/pull/14016) |
 | n8n | Fix the manual sandbox setup documentation link in Assistant onboarding | [PR #48564 ↗](https://github.com/n8n-io/n8n/pull/48564) |
 | Axios | Clarify `timeoutErrorMessage` support across adapters | [PR #11620 ↗](https://github.com/axios/axios/pull/11620) |
-| Dify | Share the endpoint graph test fixture for build and edit handlers | [PR #49257 ↗](https://github.com/langgenius/dify/pull/49257) |
+
+<sub>Archived: [Dify PR #49257 ↗](https://github.com/langgenius/dify/pull/49257) was closed without merging after upstream removed the test fixtures targeted by the refactor.</sub>
 
 <sub>Follow each PR link for its current review and merge status.</sub>
 
