@@ -106,7 +106,7 @@ I contribute bug fixes, regression tests and documentation improvements to upstr
 | OpenClaw | Clarify automatic-update restarts for foreground Gateways and correct the externally supervised update workflow | [PR #231057 ↗](https://github.com/openclaw/openclaw/pull/231057) · Merged |
 | LangGraph Redis | Fix the documented context-manager usage of RedisSaver | [PR #207 ↗](https://github.com/redis-developer/langgraph-redis/pull/207) · Merged |
 
-**Open contributions (5, as of 2026-12-25)**
+**Open contributions (8, as of 2026-12-27)**
 
 | Project | Contribution | Record |
 | :--- | :--- | :--- |
@@ -115,6 +115,9 @@ I contribute bug fixes, regression tests and documentation improvements to upstr
 | Vant | Document bottom spacing to keep the last row visible with a bottom Sticky | [PR #14016 ↗](https://github.com/youzan/vant/pull/14016) |
 | n8n | Fix the manual sandbox setup documentation link in Assistant onboarding | [PR #48564 ↗](https://github.com/n8n-io/n8n/pull/48564) |
 | Axios | Clarify `timeoutErrorMessage` support across adapters | [PR #11620 ↗](https://github.com/axios/axios/pull/11620) |
+| hello-algo | Prevent integer overflow in Java radix sort across six language editions | [PR #2080 ↗](https://github.com/krahets/hello-algo/pull/2080) |
+| JavaGuide | Correct compilation errors and generic types in array-to-List examples | [PR #2976 ↗](https://github.com/Snailclimb/JavaGuide/pull/2976) |
+| awesome-llm-apps | Avoid false breaking-change alerts in Release Radar and add offline regression tests | [PR #1664 ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1664) |
 
 <sub>Archived: [Dify PR #49257 ↗](https://github.com/langgenius/dify/pull/49257) was closed without merging after upstream removed the test fixtures targeted by the refactor.</sub>
 
