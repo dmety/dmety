@@ -96,7 +96,7 @@ I study the reliability of industrial visual anomaly detection, with a focus on 
 
 I contribute bug fixes, regression tests and documentation improvements to upstream open-source projects.
 
-**Merged contributions (5)**
+**Merged contributions (6)**
 
 | Project | Contribution | Record |
 | :--- | :--- | :--- |
@@ -105,8 +105,9 @@ I contribute bug fixes, regression tests and documentation improvements to upstr
 | Microsoft TypeScript | Add strict-mode diagnostics and regression cases for class names `eval` / `arguments` | [PR #64682 ↗](https://github.com/microsoft/TypeScript/pull/64682) · Merged |
 | OpenClaw | Clarify automatic-update restarts for foreground Gateways and correct the externally supervised update workflow | [PR #231057 ↗](https://github.com/openclaw/openclaw/pull/231057) · Merged |
 | LangGraph Redis | Fix the documented context-manager usage of RedisSaver | [PR #207 ↗](https://github.com/redis-developer/langgraph-redis/pull/207) · Merged |
+| awesome-llm-apps | Avoid false breaking-change alerts in Release Radar and add offline regression tests | [PR #1664 ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1664) · Merged |
 
-**Open contributions (8, as of 2026-12-27)**
+**Open contributions (7, as of 2026-12-28)**
 
 | Project | Contribution | Record |
 | :--- | :--- | :--- |
@@ -117,7 +118,6 @@ I contribute bug fixes, regression tests and documentation improvements to upstr
 | Axios | Clarify `timeoutErrorMessage` support across adapters | [PR #11620 ↗](https://github.com/axios/axios/pull/11620) |
 | hello-algo | Prevent integer overflow in Java radix sort across six language editions | [PR #2080 ↗](https://github.com/krahets/hello-algo/pull/2080) |
 | JavaGuide | Correct compilation errors and generic types in array-to-List examples | [PR #2976 ↗](https://github.com/Snailclimb/JavaGuide/pull/2976) |
-| awesome-llm-apps | Avoid false breaking-change alerts in Release Radar and add offline regression tests | [PR #1664 ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1664) |
 
 <sub>Archived: [Dify PR #49257 ↗](https://github.com/langgenius/dify/pull/49257) was closed without merging after upstream removed the test fixtures targeted by the refactor.</sub>
 
