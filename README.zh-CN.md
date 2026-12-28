@@ -96,7 +96,7 @@ Hi, I'm **dmety**. 我关注 **AI Agent 应用 × Java 后端工程 × 可靠性
 
 通过 Bug 修复、回归测试和文档改进参与上游开源项目。
 
-**已合并贡献（5 个）**
+**已合并贡献（6 个）**
 
 | 项目 | 贡献内容 | 记录 |
 | :--- | :--- | :--- |
@@ -105,8 +105,9 @@ Hi, I'm **dmety**. 我关注 **AI Agent 应用 × Java 后端工程 × 可靠性
 | Microsoft TypeScript | 为 `eval` / `arguments` 类名补充严格模式诊断与回归用例 | [PR #64682 ↗](https://github.com/microsoft/TypeScript/pull/64682) · 已合并 |
 | OpenClaw | 澄清前台 Gateway 自动更新与重启行为，修正外部进程监管下的更新指引 | [PR #231057 ↗](https://github.com/openclaw/openclaw/pull/231057) · 已合并 |
 | LangGraph Redis | 修正文档中 RedisSaver 的上下文管理用法 | [PR #207 ↗](https://github.com/redis-developer/langgraph-redis/pull/207) · 已合并 |
+| awesome-llm-apps | 修复 Release Radar 对非破坏性变更的误报，并补充离线回归测试 | [PR #1664 ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1664) · 已合并 |
 
-**待审核贡献（8 个，截至 2026-12-27）**
+**待审核贡献（7 个，截至 2026-12-28）**
 
 | 项目 | 贡献内容 | 记录 |
 | :--- | :--- | :--- |
@@ -117,7 +118,6 @@ Hi, I'm **dmety**. 我关注 **AI Agent 应用 × Java 后端工程 × 可靠性
 | Axios | 澄清不同适配器对 `timeoutErrorMessage` 的支持 | [PR #11620 ↗](https://github.com/axios/axios/pull/11620) |
 | hello-algo | 修复六种语言版本中 Java 基数排序的整数溢出问题 | [PR #2080 ↗](https://github.com/krahets/hello-algo/pull/2080) |
 | JavaGuide | 修正数组转 List 示例的编译错误与泛型类型 | [PR #2976 ↗](https://github.com/Snailclimb/JavaGuide/pull/2976) |
-| awesome-llm-apps | 修复 Release Radar 对非破坏性变更的误报，并补充离线回归测试 | [PR #1664 ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1664) |
 
 <sub>归档：[Dify PR #49257 ↗](https://github.com/langgenius/dify/pull/49257) 已关闭未合并，上游移除了拟重构的测试 fixture。</sub>
 
